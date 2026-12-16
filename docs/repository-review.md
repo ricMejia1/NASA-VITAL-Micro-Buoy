@@ -1,12 +1,12 @@
-# Private repository review
+# Repository release review
 
-This private branch is a candidate for Ricardo Mejia's review. The capstone team produced the shared electronics, firmware, dashboard, mechanical geometry, test records, and media. No blanket release approval or project-wide license was found in the reviewed evidence. Verify team, university, sponsor, and third-party permissions before distributing the applicable material. The candidate removes the dashboard's sponsor and university logo assets and preserves third-party source notices. See the [component notices and release scope](third-party-notices.md).
+Ricardo Mejia approved the selected repository contents for public release. The capstone team produced the shared electronics, firmware, dashboard, mechanical geometry, test records, and media. This repository preserves third-party notices and excludes the dashboard's sponsor and university logo assets. See the [component notices and release scope](third-party-notices.md).
 
-The simulator screenshot is a genuine browser capture from the reviewed source. It uses generated telemetry and omits sponsor marks. Treat it, existing photographs, board renders, and CAD as review candidates until the applicable publisher permissions are confirmed.
+The simulator screenshot is a genuine browser capture from the reviewed source. It uses generated telemetry and omits sponsor marks. Media provenance is recorded separately from engineering test evidence.
 
 ## Source disposition
 
-The recursive inventory covers 18 top-level files and 27,098 inventory rows, including loose files, archive entries and nested archive contents. The full path-level inventory is kept beside the clone for local review.
+The recursive inventory covers 18 top-level files and 27,098 inventory rows, including loose files, archive entries and nested archive contents. The original archive inventory and source records are retained separately.
 
 | Source | Included in the review commit | Held outside the commit |
 | --- | --- | --- |
@@ -26,4 +26,4 @@ The archived end-to-end path uses an embedded Feather bridge and local Web Seria
 - Mission Control installed from its lockfile, passed all 10 Node tests, and built. Vite reported a large bundle warning. Live serial, radio, and sensor operation were outside these local checks.
 - The installed GNU Arm Embedded 7.2.1 toolchain rejects the archived linker scripts' `READONLY` directive. Both snapshots built in temporary copies after that directive was removed, with the two unused-code warnings already called out in the handoff. Repository linker scripts retain the archived settings and specify a current toolchain in the setup notes.
 - The ballast reproduction script matched the packaged calculation CSV. Native SolidWorks assembly references were not opened in SolidWorks.
-- Team ownership, sponsor release conditions, media and branding rights, and third-party redistribution terms remain open. Original Office documents, order sheets, and raw records remain in the source folder.
+- Original Office documents, order sheets, and raw records remain outside the release. The release does not establish permission to redistribute excluded materials or grant a license to the team's work.

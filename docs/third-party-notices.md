@@ -1,6 +1,6 @@
 # Third-party notices and release scope
 
-The team-authored electronics, code, CAD, documentation and media in this repository are kept in private review. The source materials reviewed did not establish a project-wide license. Team, sponsor, university, media and third-party permissions must be resolved for the actual files selected for public distribution.
+This repository documents a Texas A&M team capstone. The public portfolio release covers the selected files in this repository. There is no project-wide license grant. Third-party terms apply to their identified components. Preserve team and source attribution when referring to this work.
 
 | Component | Applicable notice or source | Scope |
 | --- | --- | --- |
