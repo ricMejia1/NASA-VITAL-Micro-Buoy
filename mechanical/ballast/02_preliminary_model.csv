@@ -1,0 +1,12 @@
+parameter,value,unit,evidence_status
+superstructure_mass,1.28125,lb,user_reported_measurement
+lower_assembly_mass,1.91250,lb,user_reported_measurement
+total_unballasted_mass,3.19375,lb,derived_from_measured_assemblies
+freshwater_displacement,1.449,L,recovered_model_rounded
+initial_draft,5.31,in,recovered_model_estimate
+KG,8.39,in,recovered_model_estimate
+KB,2.94,in,recovered_model_estimate
+BM,1.01,in,recovered_model_estimate
+KM,3.95,in,derived_from_rounded_KB_BM
+GM,-4.44,in,recovered_model_estimate
+added_ballast_CG,1.0,in,recovered_model_assumption

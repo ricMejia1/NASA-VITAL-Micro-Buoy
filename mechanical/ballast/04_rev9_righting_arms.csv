@@ -1,0 +1,6 @@
+added_ballast_lb,GZ_15_deg_mm_recovered,GZ_30_deg_mm_recovered,compartment_fill_pct_recovered_estimate,added_ballast_kg_derived,total_mass_kg_derived,freshwater_displacement_L_derived,righting_moment_15_deg_Nm_derived,righting_moment_30_deg_Nm_derived
+0,-27.0,-53.1,,0.0,1.448661,1.448661,-0.383576,-0.754366
+2,-4.2,-8.7,,0.907185,2.355845,2.355845,-0.097032,-0.200996
+2.5,-1.8,-2.5,,1.133981,2.582642,2.582642,-0.045589,-0.063318
+3,0.9,3.1,84,1.360777,2.809438,2.809438,0.024796,0.085409
+3.5,3.4,8.3,98,1.587573,3.036234,3.036234,0.101236,0.247135

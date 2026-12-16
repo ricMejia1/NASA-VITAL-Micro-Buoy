@@ -1,0 +1,1762 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad_symbol_editor")
+  (symbol
+    "U2_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "DFRobot DFR0559 V1.1"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U2_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 55.88 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U2_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "SOLAR +"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P2.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "SOLAR -"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P2.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "BAT +"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P1.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "BAT -"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P1.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        power_out
+        line
+        (at 60.96 0 180)
+        (length 5.08)
+        (name
+          "5V OUT 1"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P4.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        power_out
+        line
+        (at 60.96 -2.54 180)
+        (length 5.08)
+        (name
+          "GND OUT 1"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P3.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 60.96 -5.08 180)
+        (length 5.08)
+        (name
+          "5V OUT 2"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P4.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 60.96 -7.62 180)
+        (length 5.08)
+        (name
+          "GND OUT 2"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "P3.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U1_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "ST NUCLEO-F446RE"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U1_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 66.04 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U1_ports_1_1"
+      (pin
+        power_in
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "E5V"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "CN7.6"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        power_in
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "CN7.8"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U10_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "CUSTOM SHIELD PCB"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U10_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 66.04 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U10_ports_1_1"
+      (pin
+        power_in
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "+5V_RAW"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "J8.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        power_in
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "J8.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P11_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J1 / W1"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P11_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P11_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+3V3_SHIELD"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "I2C_SDA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "I2C_SCL"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U3_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "DFRobot SEN0385"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U3_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U3_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "VCC"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "RED"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "BLACK"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "SDA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "GREEN"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "SCL"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "YELLOW"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P12_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J2 / W2"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P12_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P12_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+3V3_SHIELD"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "I2C_SDA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "I2C_SCL"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U4_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Yahboom CMP10A"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U4_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U4_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "3V3 pad"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3V3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND pad"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "GND"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "SDA pad"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "SDA"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "SCL pad"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "SCL"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P13_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J3 / W3"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P13_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P13_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+3V3_SHIELD"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "I2C_SDA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "I2C_SCL"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U5_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Adafruit DS3231"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U5_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U5_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "VIN"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "VIN"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "GND"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "SDA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "SDA"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "SCL"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "SCL"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 58.42 0 180)
+        (length 5.08)
+        (name
+          "COIN +"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "HOLDER.+"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 58.42 -2.54 180)
+        (length 5.08)
+        (name
+          "COIN -"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "HOLDER.-"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P14_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J4 / W4"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P14_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P14_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+5V_EXT"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "GPS_TX"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "GPS_RX"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U6_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Adafruit PA1616D GPS"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U6_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U6_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "VIN"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "VIN"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "GND"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "GPS TX"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "TX"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "GPS RX"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "RX"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P15_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J5 / W5"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P15_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P15_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+3V3_SHIELD"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "ONEWIRE"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U7_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Adafruit DS18B20 probe"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U7_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U7_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "VDD"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "RED"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "DATA"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "WHITE"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "BLACK"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P16_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J6 / W6"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P16_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -15.24)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P16_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+5V_EXT"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "SPI_SCK"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "SPI_MISO"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -10.16 180)
+        (length 5.08)
+        (name
+          "SPI_MOSI"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "5"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -12.7 180)
+        (length 5.08)
+        (name
+          "SD_CS"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "6"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U8_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Adafruit microSD"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U8_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -15.24)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U8_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "5V"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "CLK"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.4"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "DO"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.5"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -10.16 0)
+        (length 5.08)
+        (name
+          "DI"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.6"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -12.7 0)
+        (length 5.08)
+        (name
+          "CS"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP1.7"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "P17_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Shield J7 / W7"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "P17_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 30.48 -20.32)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "P17_ports_1_1"
+      (pin
+        passive
+        line
+        (at 35.56 0 180)
+        (length 5.08)
+        (name
+          "+5V_EXT"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -2.54 180)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -5.08 180)
+        (length 5.08)
+        (name
+          "SPI_SCK"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "3"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -7.62 180)
+        (length 5.08)
+        (name
+          "SPI_MISO"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "4"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -10.16 180)
+        (length 5.08)
+        (name
+          "SPI_MOSI"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "5"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -12.7 180)
+        (length 5.08)
+        (name
+          "LORA_CS"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "6"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -15.24 180)
+        (length 5.08)
+        (name
+          "LORA_RST"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "7"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 35.56 -17.78 180)
+        (length 5.08)
+        (name
+          "LORA_IRQ"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "8"
+          (effects
+            (font
+              (size 0.889 0.889)))))))
+  (symbol
+    "U9_ports"
+    (pin_names
+      (offset 1.016))
+    (in_bom yes)
+    (on_board no)
+    (property
+      "Reference"
+      "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property
+      "Value"
+      "Adafruit RFM95W 915 MHz"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (symbol
+      "U9_ports_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 53.34 -20.32)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol
+      "U9_ports_1_1"
+      (pin
+        passive
+        line
+        (at -5.08 0 0)
+        (length 5.08)
+        (name
+          "VIN"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.1"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name
+          "GND"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.2"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -5.08 0)
+        (length 5.08)
+        (name
+          "SCK"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.5"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -7.62 0)
+        (length 5.08)
+        (name
+          "MISO"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.6"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -10.16 0)
+        (length 5.08)
+        (name
+          "MOSI"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.7"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -12.7 0)
+        (length 5.08)
+        (name
+          "CS"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.8"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -15.24 0)
+        (length 5.08)
+        (name
+          "RST"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.9"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at -5.08 -17.78 0)
+        (length 5.08)
+        (name
+          "G0 / DIO0"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP3.4"
+          (effects
+            (font
+              (size 0.889 0.889)))))
+      (pin
+        passive
+        line
+        (at 58.42 0 180)
+        (length 5.08)
+        (name
+          "ANT"
+          (effects
+            (font
+              (size 1.016 1.016))))
+        (number
+          "JP2.1"
+          (effects
+            (font
+              (size 0.889 0.889))))))))

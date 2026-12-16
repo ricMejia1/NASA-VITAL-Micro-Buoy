@@ -1,0 +1,6 @@
+(version 1)
+# JLCPCB published SMD pad-to-pad clearance is 0.15 mm. This rule is
+# restricted to pairs of U13 pads; the general 0.2 mm routing rule remains.
+(rule "U13 manufacturer land pattern pad clearance"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U13') && B.memberOfFootprint('U13')")
+  (constraint clearance (min 0.15mm)))

@@ -1,0 +1,53 @@
+# Node
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Firmware and IDE outputs
+[Dd]ebug/
+[Rr]elease/
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+*.launch
+.metadata/
+__pycache__/
+*.py[cod]
+.venv/
+
+# KiCad and CAD local state
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.autosave
+
+# Local credentials and captured telemetry
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+BUOY*.CSV
+IMU.CSV
+SESSION.DAT
+
+# Office and OS state
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini

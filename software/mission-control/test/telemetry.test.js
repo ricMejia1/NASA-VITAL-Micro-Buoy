@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { parseTelemetryLine, packetToCsvRow, CSV_HEADER } from '../src/protocol.js';
+import { csvToFrames } from '../src/csvReplay.js';
+const base = {type:'telemetry',schema:1,device_id:'BUOY-01',seq:42,time_utc:'2026-11-30T18:30:00Z',gps:{fix:true,lat:-34.5,lon:151.2,sats:7},env:{water_temp_c:23.5,air_temp_c:24.4,humidity_pct:47.5},imu:{roll_deg:1,pitch_deg:2,heading_deg:3,accel_x_mps2:4,accel_y_mps2:5,accel_z_mps2:6,gyro_x_dps:7,gyro_y_dps:8,gyro_z_dps:9},storage:{sd_ready:true,logging:true},link:{rssi_dbm:-81,snr_db:7}};
+test('parses all nine live motion values, GPS and UTC',()=>{const p=parseTelemetryLine(JSON.stringify(base));assert.deepEqual([p.imu.rollDeg,p.imu.pitchDeg,p.imu.headingDeg,p.imu.accelX,p.imu.accelY,p.imu.accelZ,p.imu.gyroX,p.imu.gyroY,p.imu.gyroZ],[1,2,3,4,5,6,7,8,9]);assert.equal(p.gps.lon,151.2);assert.equal(p.timeUtc,'2026-11-30T18:30:00.000Z');});
+test('lost GPS and missing motion are null',()=>{const p=parseTelemetryLine(JSON.stringify({...base,time_utc:null,gps:{fix:false,lat:null,lon:null,sats:null},imu:{roll_deg:null}}));assert.equal(p.gps.fix,false);assert.equal(p.gps.lat,null);assert.equal(p.imu.gyroZ,null);assert.equal(p.timeUtc,null);});
+test('rejects invalid live GPS coordinates',()=>{assert.throws(()=>parseTelemetryLine(JSON.stringify({...base,gps:{fix:true,lat:91,lon:0}})));assert.throws(()=>parseTelemetryLine(JSON.stringify({...base,gps:{fix:true,lat:0,lon:null}})));});
+test('preserves session ID in CSV export and replay',()=>{const p=parseTelemetryLine(JSON.stringify({...base,session_id:'ABCDEF12'}));const q=parseTelemetryLine(csvToFrames(`${CSV_HEADER}\n${packetToCsvRow(p)}`)[0]);assert.equal(q.sessionId,'ABCDEF12');assert.throws(()=>parseTelemetryLine(JSON.stringify({...base,session_id:'00000000'})));});

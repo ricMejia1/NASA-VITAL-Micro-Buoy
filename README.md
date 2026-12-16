@@ -1,55 +1,78 @@
-# NASA VITAL — Micro Buoy
+# NASA VITAL Micro Buoy
 
-**Texas A&M University | ESET 420 | Engineering capstone | 2026**
+**Texas A&M University · ESET 419/420 capstone · 2026**<br>
+**Ricardo Mejia · Hardware Engineer**
 
-> Portfolio preparation: this private repository is being organized from the original team deliverables. Source files, test results, and media have not yet been imported or verified here.
+A student engineering team built a modular, solar-assisted freshwater monitoring buoy for the NASA VITAL research use case. The prototype combined a 3D-printed hull with a removable electronics core, onboard microSD logging, and a 915 MHz LoRa link to a laptop dashboard.
 
-## Project overview
+<p>
+  <img src="media/prototype-assembled.jpg" alt="Assembled black micro buoy with a solar panel on the superstructure" width="280">
+  <img src="media/prototype-sensor-core.jpg" alt="Installed sensor electronics, cabling and carrier viewed from above" width="300">
+</p>
 
-The VITAL Micro Buoy project integrates electronics, embedded firmware, a mechanical buoy platform, and a shore-side telemetry interface into a multidisciplinary engineering prototype. The work includes hardware design and integration, electrical power distribution, sensor interfacing, communication, data visualization, and buoyancy/ballast considerations.
+*Assembled capstone prototype and installed sensor core. Photographs from the final technical presentation.*
 
-## My role — Hardware Engineer
+## My hardware contributions
 
-- Custom motherboard and PCB design iterations using KiCad.
-- Sensor interfacing, wiring, embedded programming and hardware integration.
-- Telemetry pipeline and shore-side dashboard development.
-- Buoyancy and ballast analysis and support for final prototype integration.
-- Technical documentation, troubleshooting and team testing.
+I worked on the KiCad shield and motherboard iterations, power and sensor interfaces, and the integration between the electronics, STM32 firmware, and shore telemetry. I helped bring up and troubleshoot the sensor core, supported Mission Control development and team testing, and contributed buoyancy and ballast calculations using measured subassembly weights. The hull, firmware, dashboard, and validation were team deliverables.
 
-## System areas
+## System architecture
 
-| Subsystem | Engineering focus |
+```mermaid
+flowchart LR
+    Solar["Solar panels"] --> Power["Charge controller and battery"]
+    Power --> Core["STM32 NUCLEO-F446RE + Rev C shield"]
+    Sensors["Water temperature, air temperature and humidity, GPS, IMU, RTC"] --> Core
+    Core --> SD["microSD logging"]
+    Core --> Radio["915 MHz LoRa"]
+    Radio --> Feather["Feather RP2040 shore receiver"]
+    Feather -->|"USB serial"| MC["Mission Control dashboard"]
+    SD -. "CSV replay" .-> MC
+```
+
+The shield routed power and signal connections between the Nucleo and the breakout modules. The integrated source collected samples approximately every five seconds in prototype operation. It was designed to record a fuller sample locally and send selected fields over LoRa. The shore receiver translated radio frames for the browser over USB serial. Mission Control supports live serial input, simulation, and CSV replay. The final package runs locally and contains no separately deployed backend. [Telemetry protocol](docs/telemetry-protocol.md) · [Dashboard setup](software/README.md)
+
+## PCB development
+
+| Design | What it shows |
 | --- | --- |
-| Electronics | PCB schematics, layout, power distribution and sensor interfaces |
-| Embedded firmware | Microcontroller logic, data acquisition and communications |
-| Telemetry | Buoy-to-shore data exchange and processing |
-| Dashboard | Data monitoring and visualization |
-| Mechanical | Hull, packaging, buoyancy and ballast |
-| Validation | Integration tests, documentation and design iteration |
+| [Early schematics](hardware/early-schematics/) | Shield, power, and module wiring iterations plus the early integrated motherboard concept. |
+| [Rev C and C-D2](hardware/README.md) | Design history for the removable Nucleo shield. The final archive preserves the two-layer layout, system-power sheets, and module harness schematics. The report lists a nominal 55 × 62 mm board. |
+| [Preliminary motherboard Rev 2](hardware/motherboard-rev2-preliminary/) | A separate integration study for the MCU, USB, power, Wi-Fi, LoRa, storage, sensing, and expansion. The project includes its own symbols, footprints, and design rules. The demonstrated prototype used the Rev C shield. |
 
-## Planned repository organization
+<p>
+  <img src="media/rev-c-shield-on-nucleo.jpg" alt="Fabricated purple Rev C shield fitted to the STM32 Nucleo" width="280">
+  <img src="media/motherboard-rev2-front-layout.png" alt="Front layout of the preliminary integrated Rev 2 motherboard" width="420">
+</p>
 
-| Directory | Intended contents |
+*Fabricated Rev C shield on the Nucleo and the preliminary Rev 2 layout. [Rev C KiCad render](media/rev-c-shield-render.jpg).*
+
+## Buoyancy and ballast
+
+An early 30%-scale float trial rolled an open hull onto its side. Later trials with the superstructure installed and a different ballast configuration showed upright flotation. Both variables changed between trials, so the observations could not isolate the effect of ballast.
+
+For the Rev 9 analysis, I used measured subassembly weights and evaluated how loose BB ballast low in the hull affected the righting arm. In the recovered model, **3.0 lb** was the lowest sampled added mass with a positive righting arm at both 15° and 30°. The **3.5 lb** case increased the modeled righting arm and used roughly 98% of estimated compartment capacity. Those results describe the modeled configuration. The final installed ballast mass and full-scale self-righting performance remain unverified. [CAD and ballast evidence](mechanical/README.md)
+
+## Prototype testing
+
+| Evidence | What it establishes |
 | --- | --- |
-| hardware/ | KiCad project, schematics, PCB source, approved BOM and renders |
-| firmware/ | Embedded source, configuration templates and build notes |
-| software/ | Approved dashboard, telemetry and backend code |
-| mechanical/ | Approved CAD, enclosure and ballast documentation |
-| docs/ | Project overview, technical report, diagrams and verified testing evidence |
-| media/ | Approved photographs, PCB renders, prototype and dashboard screenshots |
+| Scale flotation and final demonstration | The early trials exposed a stability issue. The final report records basic flotation of the assembled prototype during the demonstration. |
+| Scale water ingress trial | After more than 27 hours with approximately 90% of the coated scale enclosure submerged in tap water, the paper towel inside was dry on inspection. |
+| Telemetry and dashboard | The November 30 closeout records dashboard readings and map movement during a short walk. The separate IMU-bus bench handoff reports motion, environmental readings, and an SD logging state at the receiver, with no GPS fix during that bench observation. |
+| Open validation | Controlled full-load flotation, timed 45° self-righting, calibrated heading, repeated cold starts, sustained logging and radio performance, and environmental endurance require further evidence. |
 
-## Publication checklist
+[Test evidence and source references](docs/testing-evidence.md) · [Known integration issues](docs/known-issues.md)
 
-- [ ] Inventory original project files without modifying the source archive.
-- [ ] Identify final revisions and preserve relevant engineering history.
-- [ ] Screen source code, documents and images for credentials, personal information and restricted material.
-- [ ] Confirm permissions for team-owned and sponsor-provided materials.
-- [ ] Validate the build and hardware documentation where possible.
-- [ ] Include verified prototype photographs and test results.
-- [ ] Review the complete repository before changing visibility or licensing.
+## Repository guide
 
-## Portfolio
+| Directory | Contents |
+| --- | --- |
+| [hardware](hardware/) | KiCad shield revisions and preliminary integrated motherboard |
+| [firmware](firmware/) | STM32 sources and CircuitPython shore receiver |
+| [software](software/) | Mission Control dashboard, protocol parsing, and replay tests |
+| [mechanical](mechanical/) | Rev 9 CAD, Rev 7 geometry, and recovered ballast calculations |
+| [docs](docs/) | Technical evidence, telemetry reference, and repository review notes |
+| [media](media/) | Prototype photographs and PCB visuals |
 
-[Visit my engineering portfolio](https://ricardomejia.dev)
-
-This is an academic team project. The repository is a curated collection of approved project material, not an official NASA repository. No license has been selected pending review of ownership and publication permissions.
+This is a Texas A&M team capstone case study. Project ownership and third-party notices are tracked in the [repository review](docs/repository-review.md). [Engineering portfolio](https://ricardomejia.dev)
