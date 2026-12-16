@@ -1,6 +1,6 @@
 # Mechanical design
 
-[Rev 9](rev9/) contains STEP exports for the assembly, combined hull, and superstructure, along with native SolidWorks sources and selected fabrication meshes. The assembly STEP is the portable reference. Opening the native assembly can require resolving external SolidWorks part references. [Rev 7 geometry](history/rev7/) preserves the earlier design in STEP.
+[Rev 9](rev9/) contains STEP exports for the assembly, combined hull, and superstructure, along with selected fabrication meshes. The assembly STEP is the portable reference. Native SolidWorks snapshots are held in the private archive because they contain workstation metadata. [Rev 7 geometry](history/rev7/) preserves the earlier design in STEP.
 
 The team reported basic flotation of the assembled capstone prototype. Earlier coated scale-enclosure and fountain trials use separate test configurations. The as-built counterweight, controlled self-righting angle, and full-scale endurance remain unverified. [Test evidence](../docs/testing-evidence.md)
 
