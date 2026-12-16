@@ -47,6 +47,10 @@ The shield routed power and signal connections between the Nucleo and the breako
 
 *Fabricated Rev C shield on the Nucleo and the preliminary Rev 2 layout. [Rev C KiCad render](media/rev-c-shield-render.jpg).*
 
+![Mission Control overview with simulated position, environmental readings, radio status, and buoy orientation](media/mission-control-simulated.png)
+
+*Mission Control running in Simulator mode. All telemetry shown is synthetic.* [Simulator and replay setup](software/README.md)
+
 ## Buoyancy and ballast
 
 An early 30%-scale float trial rolled an open hull onto its side. Later trials with the superstructure installed and a different ballast configuration showed upright flotation. Both variables changed between trials, so the observations could not isolate the effect of ballast.

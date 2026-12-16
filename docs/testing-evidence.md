@@ -9,4 +9,6 @@
 | Final firmware bundle, separate IMU bench notes | Receiver reported numeric motion readings, SHT31 values, and SD ready/logging. | Heading was uncalibrated and GPS had no fix during the observation. |
 | Final Report, closeout | The revised assembled prototype floated during the demonstration. | The evidence does not establish storm durability, unattended operation, or readiness for field deployment. |
 
+The [Mission Control review screenshot](../media/mission-control-simulated.png) uses synthetic telemetry. Its displayed values and track illustrate the interface and are separate from the November 30 hardware observations.
+
 The report's milestone checklist includes statements about 48-hour operation and field readiness. The detailed test records, closeout observations, and firmware handoff are the basis for the status recorded here. [Original bench notes](../firmware/stm32-imu-separate-bus/README_IMU_BUS.md) · [Remaining hardware checks](hardware-test-plan.md)
