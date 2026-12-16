@@ -1,6 +1,6 @@
 # Private repository review
 
-The local commit is a candidate for Ricardo Mejia's review. The capstone team produced the shared electronics, firmware, dashboard, mechanical geometry, test records, and media. No blanket release approval or project-wide license was found in the reviewed evidence. Verify team, university, sponsor, and third-party permissions before distributing the applicable material. The candidate removes the dashboard's sponsor and university logo assets and preserves third-party source notices.
+This private branch is a candidate for Ricardo Mejia's review. The capstone team produced the shared electronics, firmware, dashboard, mechanical geometry, test records, and media. No blanket release approval or project-wide license was found in the reviewed evidence. Verify team, university, sponsor, and third-party permissions before distributing the applicable material. The candidate removes the dashboard's sponsor and university logo assets and preserves third-party source notices. See the [component notices and release scope](third-party-notices.md).
 
 The simulator screenshot is a genuine browser capture from the reviewed source. It uses generated telemetry and omits sponsor marks. Treat it, existing photographs, board renders, and CAD as review candidates until the applicable publisher permissions are confirmed.
 
