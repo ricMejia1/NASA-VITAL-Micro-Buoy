@@ -1,7 +1,5 @@
 # Repository release review
 
-Ricardo Mejia approved the selected repository contents for public release. The capstone team produced the shared electronics, firmware, dashboard, mechanical geometry, test records, and media. This repository preserves third-party notices and excludes the dashboard's sponsor and university logo assets. See the [component notices and release scope](third-party-notices.md).
-
 The simulator screenshot is a genuine browser capture from the reviewed source. It uses generated telemetry and omits sponsor marks. Media provenance is recorded separately from engineering test evidence.
 
 ## Source disposition
