@@ -79,4 +79,4 @@ For the Rev 9 analysis, I used measured subassembly weights and evaluated how lo
 | [docs](docs/) | Technical evidence, telemetry reference, and repository review notes |
 | [media](media/) | Prototype photographs and PCB visuals |
 
-This is a Texas A&M team capstone case study. Project ownership and third-party notices are tracked in the [repository review](docs/repository-review.md). [Engineering portfolio](https://ricardomejia.dev)
+
